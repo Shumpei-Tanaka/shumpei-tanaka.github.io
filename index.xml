@@ -10,13 +10,19 @@
     <link>https://shumpei-tanaka.github.io/articles.base</link>
     <guid>https://shumpei-tanaka.github.io/articles.base</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 20 Nov 2026 04:52:19 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 23:26:58 GMT</pubDate>
   </item><item>
     <title>Tag Index</title>
     <link>https://shumpei-tanaka.github.io/tags/</link>
     <guid>https://shumpei-tanaka.github.io/tags/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 20 Nov 2026 04:52:19 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 23:26:58 GMT</pubDate>
+  </item><item>
+    <title>Ross Agentic AI Assistant + Claude Code Desktop + SSH + LiteLLM セットアップ</title>
+    <link>https://shumpei-tanaka.github.io/ross-agentic-ai-assistant-+-claude-code-desktop-+-ssh-+-litellm-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97</link>
+    <guid>https://shumpei-tanaka.github.io/ross-agentic-ai-assistant-+-claude-code-desktop-+-ssh-+-litellm-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97</guid>
+    <description><![CDATA[ 確認した環境 Windowsホストで Claude Code Desktop を起動。amd-doc-search へアクセスする。 Claude Code Desktop で SSHを使って Linuxゲスト に接続、 Claude Code を起動 Linuxゲストの Claude Code が vivado-mcp-server を起動する LLM は LiteLLM ゲートウェイを使用する flowchart LR subgraph Host[&quot;Windowsホスト機&quot;] Desktop[&quot;Claude Code Desktop&quot;] MCP2[&... ]]></description>
+    <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
   </item><item>
     <title>Hideout</title>
     <link>https://shumpei-tanaka.github.io/</link>
@@ -58,12 +64,6 @@
     <link>https://shumpei-tanaka.github.io/ja/posts/2024-05-28-multi-lang-site-with-hakyll</link>
     <guid>https://shumpei-tanaka.github.io/ja/posts/2024-05-28-multi-lang-site-with-hakyll</guid>
     <description><![CDATA[ 構想: ファイルベースで多言語 次のような構成で記事を書いて多言語サイトを作る posts/2024-05-28-filename-en.md posts/2024-05-28-filename-jp.md Route の変更 まずは Route を変更する。変更のイメージを次に示す。 元ファイルのパス posts/2024-05-28-filename-en.md posts/2024-05-28-filename-jp.md 変換後 html のパス en/2024-05-28-filename.html jp/2024-05-28-filename.html これを実現するには Rout... ]]></description>
-    <pubDate>Mon, 27 May 2024 15:00:00 GMT</pubDate>
-  </item><item>
-    <title>to build multi lang site with Hakyll</title>
-    <link>https://shumpei-tanaka.github.io/en/posts/2024-05-28-multi-lang-site-with-hakyll</link>
-    <guid>https://shumpei-tanaka.github.io/en/posts/2024-05-28-multi-lang-site-with-hakyll</guid>
-    <description><![CDATA[ multi-lang by file base Create a multi-lang site by writing articles with the following structure. ]]></description>
     <pubDate>Mon, 27 May 2024 15:00:00 GMT</pubDate>
   </item>
     </channel>
