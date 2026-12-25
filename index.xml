@@ -1,70 +1,79 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
-    <channel>
-      <title>S6T5</title>
-      <link>https://shumpei-tanaka.github.io</link>
-      <description>Last 10 notes on S6T5</description>
-      <generator>Quartz -- quartz.jzhao.xyz</generator>
-      <item>
-    <title>ffmpeg で動画をカットするスクリプト 2026-12-21</title>
-    <link>https://shumpei-tanaka.github.io/assets/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-2026-12-21.excalidraw</link>
-    <guid>https://shumpei-tanaka.github.io/assets/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-2026-12-21.excalidraw</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 24 Dec 2026 08:26:16 GMT</pubDate>
-  </item><item>
-    <title>Articles</title>
-    <link>https://shumpei-tanaka.github.io/articles.base</link>
-    <guid>https://shumpei-tanaka.github.io/articles.base</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 24 Dec 2026 08:26:16 GMT</pubDate>
-  </item><item>
-    <title>ffmpeg で動画をカットするスクリプト</title>
-    <link>https://shumpei-tanaka.github.io/assets/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/</link>
-    <guid>https://shumpei-tanaka.github.io/assets/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 24 Dec 2026 08:26:16 GMT</pubDate>
-  </item><item>
-    <title>Assets</title>
-    <link>https://shumpei-tanaka.github.io/assets/</link>
-    <guid>https://shumpei-tanaka.github.io/assets/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 24 Dec 2026 08:26:16 GMT</pubDate>
-  </item><item>
-    <title>Tag Index</title>
-    <link>https://shumpei-tanaka.github.io/tags/</link>
-    <guid>https://shumpei-tanaka.github.io/tags/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 24 Dec 2026 08:26:16 GMT</pubDate>
-  </item><item>
-    <title>ffmpeg で動画をカットするスクリプト</title>
-    <link>https://shumpei-tanaka.github.io/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88</link>
-    <guid>https://shumpei-tanaka.github.io/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88</guid>
-    <description><![CDATA[ ffmpeg -c copy -ss &lt;start&gt; -to &lt;end&gt; で動画を切り出すとめっちゃ早い。 エンコード不要でカットできるのと、容量も確実に減って便利。 だけど、&lt;start&gt;, &lt;end&gt; を何も考えずに指定すると、動画が切った部分で不整合を起こして 急に加速する とか 4~8秒間くらい真っ暗 とか が起こる。 これを起こさずに動画を切るには、最寄りのキーフレームを探して指定すればよい 動画を切るときは大体必要な部分だけ切り取るか要らないところだけ捨てればいいと思う。 ここで、4つの操作を用意した。図も用意した。 関数使用例動作v... ]]></description>
-    <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-  </item><item>
-    <title>ffprobe を YTDLnis のターミナルで使う方法</title>
-    <link>https://shumpei-tanaka.github.io/ffprobe-%E3%82%92-ytdlnis-%E3%81%AE%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%81%A7%E4%BD%BF%E3%81%86%E6%96%B9%E6%B3%95</link>
-    <guid>https://shumpei-tanaka.github.io/ffprobe-%E3%82%92-ytdlnis-%E3%81%AE%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%81%A7%E4%BD%BF%E3%81%86%E6%96%B9%E6%B3%95</guid>
-    <description><![CDATA[ How to use ffprobe command in YTDLnis’s terminal. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-  </item><item>
-    <title>vi, ex の配布されてた三つ折りパンプレットのlualatex版</title>
-    <link>https://shumpei-tanaka.github.io/vi,-ex-%E3%81%AE%E9%85%8D%E5%B8%83%E3%81%95%E3%82%8C%E3%81%A6%E3%81%9F%E4%B8%89%E3%81%A4%E6%8A%98%E3%82%8A%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%83%88%E3%81%AElualatex%E7%89%88</link>
-    <guid>https://shumpei-tanaka.github.io/vi,-ex-%E3%81%AE%E9%85%8D%E5%B8%83%E3%81%95%E3%82%8C%E3%81%A6%E3%81%9F%E4%B8%89%E3%81%A4%E6%8A%98%E3%82%8A%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%83%88%E3%81%AElualatex%E7%89%88</guid>
-    <description><![CDATA[ まあまあ調整したからおいとく Release ページに pdf もおいとく (多分) LLM 君にざっと起こしてもらって、手動調整したもの。 作ったはいいものの結局自分向けに別途 Excalidraw した … github.com/Shumpei-Tanaka/vi-editor-reference-trifold-lualatex r/LinuxTeck: Why does Vim use H, J, K and L instead of the arrow keys? www.reddit.com/r/LinuxTeck/s/qbWf6pBDNm michaelpaoli pile of... ]]></description>
-    <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-  </item><item>
-    <title>Ross Agentic AI Assistant + Claude Code Desktop + SSH + LiteLLM セットアップ</title>
-    <link>https://shumpei-tanaka.github.io/ross-agentic-ai-assistant-+-claude-code-desktop-+-ssh-+-litellm-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97</link>
-    <guid>https://shumpei-tanaka.github.io/ross-agentic-ai-assistant-+-claude-code-desktop-+-ssh-+-litellm-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97</guid>
-    <description><![CDATA[ 確認した環境 Windowsホストで Claude Code Desktop を起動。amd-doc-search へアクセスする。 Claude Code Desktop で SSHを使って Linuxゲスト に接続、 Claude Code を起動 Linuxゲストの Claude Code が vivado-mcp-server を起動する LLM は LiteLLM ゲートウェイを使用する flowchart LR subgraph Host[&quot;Windowsホスト機&quot;] Desktop[&quot;Claude Code Desktop&quot;] MCP2[&... ]]></description>
-    <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
-  </item><item>
-    <title>Hideout</title>
-    <link>https://shumpei-tanaka.github.io/</link>
-    <guid>https://shumpei-tanaka.github.io/</guid>
-    <description><![CDATA[ Contact NameLinke-mails6.tanaka.pub@gmail.comgithubShumpei-Tanaka Articles . ]]></description>
-    <pubDate>Thu, 19 Nov 2026 15:00:00 GMT</pubDate>
-  </item>
-    </channel>
-  </rss>
+  <channel>
+    <title>S6T5</title>
+    <link>https://shumpei-tanaka.github.io</link>
+    <description>Last 10 notes on S6T5</description>
+    <generator>Quartz -- quartz.jzhao.xyz</generator>
+    <item>
+      <title>ffmpeg で動画をカットするスクリプト 2026-12-21</title>
+      <link>https://shumpei-tanaka.github.io/assets/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-2026-12-21.excalidraw/</link>
+      <guid>https://shumpei-tanaka.github.io/assets/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-2026-12-21.excalidraw/</guid>
+      <description><![CDATA[  ]]></description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Articles</title>
+      <link>https://shumpei-tanaka.github.io/articles.base/</link>
+      <guid>https://shumpei-tanaka.github.io/articles.base/</guid>
+      <description><![CDATA[  ]]></description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ffmpeg で動画をカットするスクリプト</title>
+      <link>https://shumpei-tanaka.github.io/assets/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/</link>
+      <guid>https://shumpei-tanaka.github.io/assets/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/</guid>
+      <description><![CDATA[  ]]></description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Assets</title>
+      <link>https://shumpei-tanaka.github.io/assets/</link>
+      <guid>https://shumpei-tanaka.github.io/assets/</guid>
+      <description><![CDATA[  ]]></description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tag Index</title>
+      <link>https://shumpei-tanaka.github.io/tags/</link>
+      <guid>https://shumpei-tanaka.github.io/tags/</guid>
+      <description><![CDATA[  ]]></description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ffprobe を YTDLnis のターミナルで使う方法</title>
+      <link>https://shumpei-tanaka.github.io/ffprobe-%E3%82%92-ytdlnis-%E3%81%AE%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%81%A7%E4%BD%BF%E3%81%86%E6%96%B9%E6%B3%95/</link>
+      <guid>https://shumpei-tanaka.github.io/ffprobe-%E3%82%92-ytdlnis-%E3%81%AE%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%81%A7%E4%BD%BF%E3%81%86%E6%96%B9%E6%B3%95/</guid>
+      <description><![CDATA[ How to use ffprobe command in YTDLnis’s terminal. ]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ffmpeg で動画をカットするスクリプト</title>
+      <link>https://shumpei-tanaka.github.io/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/</link>
+      <guid>https://shumpei-tanaka.github.io/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88/</guid>
+      <description><![CDATA[ ffmpeg -c copy -ss &lt;start&gt; -to &lt;end&gt; で動画を切り出すとめっちゃ早い。 エンコード不要でカットできるのと、容量も確実に減って便利。 だけど、&lt;start&gt;, &lt;end&gt; を何も考えずに指定すると、動画が切った部分で不整合を起こして 急に加速する とか 4~8秒間くらい真っ暗 とか が起こる。 これを起こさずに動画を切るには、最寄りのキーフレームを探して指定すればよい 動画を切るときは大体必要な部分だけ切り取るか要らないところだけ捨てればいいと思う。 ここで、4つの操作を用意した。図も用意した。 関数使用例動作v... ]]></description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>vi, ex の配布されてた三つ折りパンプレットのlualatex版</title>
+      <link>https://shumpei-tanaka.github.io/vi,-ex-%E3%81%AE%E9%85%8D%E5%B8%83%E3%81%95%E3%82%8C%E3%81%A6%E3%81%9F%E4%B8%89%E3%81%A4%E6%8A%98%E3%82%8A%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%83%88%E3%81%AElualatex%E7%89%88/</link>
+      <guid>https://shumpei-tanaka.github.io/vi,-ex-%E3%81%AE%E9%85%8D%E5%B8%83%E3%81%95%E3%82%8C%E3%81%A6%E3%81%9F%E4%B8%89%E3%81%A4%E6%8A%98%E3%82%8A%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%83%88%E3%81%AElualatex%E7%89%88/</guid>
+      <description><![CDATA[ まあまあ調整したからおいとく Release ページに pdf もおいとく github.com/Shumpei-Tanaka/vi-editor-reference-trifold-lualatex/releases LLM 君にざっと起こしてもらって、手動調整したもの。 作ったはいいものの結局自分向けに別途 Excalidraw した … github.com/Shumpei-Tanaka/vi-editor-reference-trifold-lualatex r/LinuxTeck: Why does Vim use H, J, K and L instead of the arrow... ]]></description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ross Agentic AI Assistant + Claude Code Desktop + SSH + LiteLLM セットアップ</title>
+      <link>https://shumpei-tanaka.github.io/ross-agentic-ai-assistant-+-claude-code-desktop-+-ssh-+-litellm-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97/</link>
+      <guid>https://shumpei-tanaka.github.io/ross-agentic-ai-assistant-+-claude-code-desktop-+-ssh-+-litellm-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97/</guid>
+      <description><![CDATA[ 確認した環境 Windowsホストで Claude Code Desktop を起動。amd-doc-search へアクセスする。 Claude Code Desktop で SSHを使って Linuxゲスト に接続、 Claude Code を起動 Linuxゲストの Claude Code が vivado-mcp-server を起動する LLM は LiteLLM ゲートウェイを使用する flowchart LR subgraph Host[&quot;Windowsホスト機&quot;] Desktop[&quot;Claude Code Desktop&quot;] MCP2[&... ]]></description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hideout</title>
+      <link>https://shumpei-tanaka.github.io/</link>
+      <guid>https://shumpei-tanaka.github.io/</guid>
+      <description><![CDATA[ Contact NameLinke-mails6.tanaka.pub@gmail.comgithubShumpei-Tanaka Articles . ]]></description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
